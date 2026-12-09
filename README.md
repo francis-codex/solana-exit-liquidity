@@ -42,6 +42,6 @@ The script makes 2 CoinGecko calls and ~30 Jupiter quotes (`lite-api.jup.ag`, ke
 
 Concentrated liquidity (Orca Whirlpool, Meteora DLMM, Raydium CLMM) and multi-venue routing make the real number differ from the estimate, in either direction. That gap is the point.
 
-Full walkthrough: [ARTICLE.md](ARTICLE.md). Live version over 2,000 Solana tokens, every night: [exit-index.seedlesslabs.xyz](https://exit-index.seedlesslabs.xyz).
+Full walkthrough: [exit-index.seedlesslabs.xyz/recipe](https://exit-index.seedlesslabs.xyz/recipe) (source: [ARTICLE.md](ARTICLE.md)). Live version over 2,000 Solana tokens, every night: [exit-index.seedlesslabs.xyz](https://exit-index.seedlesslabs.xyz).
 
 MIT licensed.

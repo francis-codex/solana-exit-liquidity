@@ -13,7 +13,7 @@
 
 The classic way to size an exit is constant-product math: if a pool holds `R` dollars, half of it is your token, and a sale that moves the price by `i` is about `R/2 × i/(1−i)`.
 
-That math is right for an old-style AMM pool. Most Solana liquidity no longer sits in those. Orca Whirlpools, Meteora DLMM and Raydium CLMM concentrate liquidity near the current price, and aggregators split one sale across many venues. Both make the real number differ from the reserve number, sometimes by 5x.
+That math is right for an old-style AMM pool. Most Solana liquidity no longer sits in those. Orca Whirlpools, Meteora DLMM and Raydium CLMM concentrate liquidity near the current price, and aggregators split one sale across many venues. Both make the real number differ from the reserve number, sometimes by 6x.
 
 So we use CoinGecko for what it does best (finding the token, price and pools across every Solana DEX), then measure the sale with a quote.
 
